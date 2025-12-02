@@ -1,0 +1,200 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+/* header */
+header {
+    width: 100%;
+    padding: 20px;
+    background: #111;
+    color: #fff;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: fixed;
+    top: 0;
+    z-index: 10;
+}
+
+.logo {
+    font-size: 26px;
+    font-weight: bold;
+}
+.logo span {
+    color: #ff4d4d;
+}
+
+nav  {
+    display: flex;
+    gap: 25px;
+}
+nav a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: 500;
+}
+nav a:hover {
+    color: #ff4d4d;
+}
+
+.menu-icon {
+    display: none;
+    font-size: 30px;
+    cursor: pointer;
+}
+/* hero */
+.hero {
+    height: 100vh;
+    background-image: url(https://images.pexels.com/photos/1552242/pexels-photo-1552242.jpeg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-left: 80px;
+    color: #fff;
+    position: relative;
+}
+
+.hero-content h1 {
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+
+.btn {
+    padding: 12px 25px;
+    background: #ff4d4d;
+    color: #fff;
+    border: none;
+    cursor: pointer;
+    transition: 0.3s;
+}
+.btn:hover {
+    background: #cc0000;
+}
+/* section */
+.section-title {
+    text-align: center;
+    margin: 80px 0 20px;
+    font-size: 35px;
+    color: #222;
+}
+/* services */
+.services .service-boxes {
+    display: flex;
+    max-width: 100px;
+    margin: auto;
+    gap: 30px;
+    padding: 20px;
+}
+.box {
+    background: #fff;
+    padding: 20px;
+    box-shadow: 0 0 10px #ccc;
+    text-align: center;
+
+}
+
+/* trainers */
+.trainers .trainer-list {
+    display: flex;
+    gap: 30px;
+    max-width: 1100px;
+    margin: auto;
+    padding: 20px;
+}
+.trainer-card {
+    flex: 1;
+    text-align: center;
+}
+.trainer-card img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+/* pricing */
+.pricing .pricing-plans {
+    display: flex;
+    gap: 30px;
+    max-width: 500px;
+    margin: auto;
+}
+.pricing .pricing-plans ul {
+    list-style-type: none;
+}
+.plan {
+    background: #fff;
+    padding: 20px;
+    width: 30%;
+    text-align: center;
+    box-shadow: 0 0 10px #ccc;
+}
+.plan.featured {
+    border: 2px solid #ff4d4d;
+    transform: scale(1.05);
+
+}
+.price {
+    font-size: 28px;
+    margin: 10px 0;
+    color: #ff4d4d;
+}
+.plan ul li {
+    padding: 6px 0;
+}
+/* contact */
+.contact form {
+    max-width: 500px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+.contact input, .contact textarea{
+    padding: 12px;
+    border: 1px solid #ccc;
+    font-size: 16px;
+}
+textarea {
+    height: 120px;
+}
+/* footer */
+footer {
+    background: #111;
+    color: #fff;
+    text-align: center;
+    padding: 18px;
+    margin-top: 40px;
+}
+
+/* responsive */
+@media(max-width: 768px) {
+    nav {
+        display: none;
+        flex-direction: column;
+        background: #222;
+        position: absolute;
+        top: 70px;
+        right: 0;
+        padding: 20px;
+    }
+    nav a {
+        margin: 10px 0;
+    }
+    .menu-icon {
+        display: block;
+    }
+    .services .service-boxes,
+    .trainers .trainer-list,
+    .pricing .pricing-plans {
+        flex-direction: column;
+        width: 90%;
+    }
+    .plan {
+        width: 90%;
+        margin: auto;
+    }
+}
